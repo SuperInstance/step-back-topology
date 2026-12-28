@@ -8,4 +8,7 @@ keywords = ["topology", "betti", "vietoris-rips", "step-back", "TDA"]
 categories = ["mathematics", "data-structures", "science"]
 repository = "https://github.com/SuperInstance/step-back-topology"
 
+homepage = "https://github.com/SuperInstance/step-back-topology"
+documentation = "https://docs.rs/step-back-topology"
+readme = "README.md"
 [dependencies]
